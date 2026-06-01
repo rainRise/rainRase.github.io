@@ -2,7 +2,7 @@
 title: aidiary-config.py
 published: 2026-05-30
 description: 'config.py'
-image: '/assets/desktop-banner/13.jepg'
+image: '/assets/desktop-banner/13.jpeg'
 tags: [自主学习]
 category: '知识点'
 draft: false 

@@ -2,7 +2,7 @@
 title: aidiary-main.py
 published: 2026-05-28
 description: 'main.py'
-image: '/assets/desktop-banner/12.jepg'
+image: '/assets/desktop-banner/12.jpeg'
 tags: [自主学习]
 category: '知识点'
 draft: false 

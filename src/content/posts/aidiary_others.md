@@ -2,7 +2,7 @@
 title: aidiary-auth.py-auth_service.py
 published: 2026-05-30
 description: 'auth.py | auth_service.py'
-image: '/assets/desktop-banner/14.jepg'
+image: '/assets/desktop-banner/14.jpeg'
 tags: [自主学习]
 category: '知识点'
 draft: false 

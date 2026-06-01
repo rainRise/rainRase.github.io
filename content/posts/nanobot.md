@@ -2,7 +2,7 @@
 title: nanobot
 published: 2026-05-15
 description: 'nanobot'
-image: '/assets/desktop-banner/11.jepg'
+image: '/assets/desktop-banner/11.jpeg'
 tags: [自主学习]
 category: '知识点'
 draft: false 
