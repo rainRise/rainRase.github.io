@@ -1,6 +1,6 @@
 ---
-title: aidiary-api.ts
-published: 2026-06-03
+title: spring-ai.ts
+published: 2026-08-15
 description: 'api.ts'
 image: '/assets/desktop-banner/17.jpeg'
 tags: [自主学习]
